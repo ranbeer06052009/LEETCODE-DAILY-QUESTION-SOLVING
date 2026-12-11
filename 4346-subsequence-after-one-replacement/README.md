@@ -1,4 +1,4 @@
-<p>You are given two strings <code>s</code> and <code>t</code> consisting of lowercase English letters.</p>
+<h2><a href="https://leetcode.com/problems/subsequence-after-one-replacement">Subsequence After One Replacement</a></h2> <img src='https://img.shields.io/badge/Difficulty-Medium-orange' alt='Difficulty: Medium' /><hr><p>You are given two strings <code>s</code> and <code>t</code> consisting of lowercase English letters.</p>
 
 <p>You may choose <strong>at most</strong> one index in <code>s</code> and replace the character at that index with any lowercase English letter.</p>
 
