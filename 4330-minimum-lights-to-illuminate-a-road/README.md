@@ -1,4 +1,4 @@
-<p>You are given an integer array <code>lights</code> of length <code>n</code>, representing positions 0 through <code>n - 1</code> on a road.</p>
+<h2><a href="https://leetcode.com/problems/minimum-lights-to-illuminate-a-road">Minimum Lights to Illuminate a Road</a></h2> <img src='https://img.shields.io/badge/Difficulty-Medium-orange' alt='Difficulty: Medium' /><hr><p>You are given an integer array <code>lights</code> of length <code>n</code>, representing positions 0 through <code>n - 1</code> on a road.</p>
 
 <p>For each position <code>i</code>:</p>
 
